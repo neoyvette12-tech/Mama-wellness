@@ -1,0 +1,10 @@
+{
+  "name": "Mama Wellness",
+  "short_name": "Mama Wellness",
+  "description": "A gentle postpartum wellness companion.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fffafc",
+  "theme_color": "#a83f73",
+  "icons": []
+}
