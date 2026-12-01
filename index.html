@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#a83f73">
+  <meta name="description" content="A gentle postpartum wellness companion for mothers.">
+  <title>Mama Wellness | A little care for you</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Home"><span class="brand-mark">✿</span><span id="brandName">Mama Wellness</span></a>
+    <span class="tag">YOUR WELLBEING MATTERS</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">A softer space for motherhood</p>
+      <h1>Hello, mama <span aria-hidden="true">💗</span></h1>
+      <p>You deserve care, too. Take today one gentle step at a time.</p>
+      <div class="hero-note">There is no perfect way to recover. Your journey is your own.</div>
+    </section>
+
+    <section class="checkin card">
+      <div class="section-heading">
+        <div><p class="eyebrow">A MOMENT FOR YOU</p><h2>How are you feeling today?</h2></div>
+        <span class="sun">☀️</span>
+      </div>
+      <div class="moods" role="group" aria-label="Choose how you feel">
+        <button class="mood" data-mood="Good"><span>😊</span>Good</button>
+        <button class="mood" data-mood="Okay"><span>🙂</span>Okay</button>
+        <button class="mood" data-mood="Tired"><span>😴</span>Tired</button>
+        <button class="mood" data-mood="Overwhelmed"><span>🥺</span>Overwhelmed</button>
+      </div>
+      <p id="checkinMessage" class="feedback" aria-live="polite">Whatever you're feeling, you deserve kindness.</p>
+    </section>
+
+    <section class="grid">
+      <article class="feature feature-peach">
+        <span class="feature-icon">🌿</span><h3>Gentle wellbeing</h3>
+        <p>Small, realistic ways to care for yourself.</p>
+        <button class="text-button" data-open="wellbeing">Explore <span>→</span></button>
+      </article>
+      <article class="feature feature-lilac">
+        <span class="feature-icon">🫶</span><h3>Emotional support</h3>
+        <p>You're not expected to do everything alone.</p>
+        <button class="text-button" data-open="support">Read more <span>→</span></button>
+      </article>
+      <article class="feature feature-mint">
+        <span class="feature-icon">💧</span><h3>Little self-care</h3>
+        <p>Choose one kind thing to do for yourself.</p>
+        <button class="text-button" data-open="selfcare">Choose one <span>→</span></button>
+      </article>
+      <article class="feature feature-yellow">
+        <span class="feature-icon">📖</span><h3>My journey</h3>
+        <p>Keep a private note about how today feels.</p>
+        <button class="text-button" data-open="journal">Write a note <span>→</span></button>
+      </article>
+    </section>
+
+    <section class="daily card">
+      <p class="eyebrow">A GENTLE REMINDER</p>
+      <h2>You are a whole person, not just a caregiver.</h2>
+      <p>Rest is productive. Asking for help is strong. You do not have to earn care.</p>
+    </section>
+
+    <section class="safety">
+      <h2>When you need more support</h2>
+      <p>This app is for general wellbeing information, not medical advice or a substitute for a healthcare professional.</p>
+      <p>If you have thoughts of harming yourself or your baby, feel unable to stay safe, or experience severe or frightening symptoms, seek urgent help now. In South Africa, call emergency services (112 from a cellphone) or go to the nearest emergency department. You can also contact your maternity care provider or clinic.</p>
+      <p>For exercise or physical recovery after birth, ask your midwife, doctor or physiotherapist what is appropriate for your circumstances—especially after a C-section, complications, pain, heavy bleeding, dizziness or pelvic-floor symptoms.</p>
+    </section>
+  </main>
+
+  <footer><span id="footerBrand">Mama Wellness</span> · Made with care for mothers in South Africa 🇿🇦</footer>
+
+  <dialog id="contentDialog">
+    <button class="close" aria-label="Close">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
